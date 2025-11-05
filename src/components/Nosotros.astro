@@ -1,0 +1,39 @@
+---
+import image from '../assets/images/nosotros.jpg';
+import fondo from '../assets/images/frente-pablo.jpg';
+import MisionVisionyValores from '../components/MisionVisionyValores.astro';
+
+---
+<section class="relative h-[300px] md:h-[420px]">
+  <img
+    src={fondo.src}
+    alt="Fachada del Liceo Pablo Neruda"
+    class="absolute inset-0 w-full h-full object-cover"
+    loading="lazy"
+  />
+  <div class="overlay"></div>
+
+  <div class="relative z-10 flex items-center justify-center h-full px-4">
+    <h1 class="titulo-principal !text-blanco">
+      Sobre Nosotros
+    </h1>
+  </div>
+</section>
+
+<section class="py-16 bg-gray-100">
+  <div class="container mx-auto px-4">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="titulos">
+        Un Legado de Educación y Excelencia
+      </h2>
+      <p class="texto-gen">
+        El Liceo Técnico Profesional Pablo Neruda fue fundado con el compromiso de ofrecer una educación de calidad que prepare a los jóvenes para los desafíos del futuro. Desde nuestros inicios, hemos crecido de la mano de la comunidad, adaptándonos a las nuevas tecnologías y a las necesidades del mundo laboral para seguir siendo un pilar fundamental en la formación de nuestros estudiantes.
+      </p>
+    </div>
+  </div>
+  <img src={image.src} alt="Fachada del Liceo Pablo Neruda" class="mx-auto w-[1000px] h-auto rounded-lg shadow-lg py-4">
+</section>
+
+<div class="py-16 bg-white">
+  <MisionVisionyValores />
+</div>

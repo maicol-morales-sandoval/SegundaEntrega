@@ -1,0 +1,22 @@
+---
+const images = [
+  { src: "src/assets/images/galeria/pv2.jpg", alt: "Estudiantes en laboratorio" },
+  { src: "src/assets/images/galeria/pv3.jpg", alt: "Actividad deportiva" },
+  { src: "src/assets/images/galeria/pv4.jpg", alt: "Proyecto de estudiantes" },
+  { src: "src/assets/images/galeria/pv.jpg", alt: "Clase de párvulos" }
+];
+---
+<section class="py-12">
+  <div class="container mx-auto px-6">
+    <h2 class="titulos">Nuestra Vida en el Liceo</h2>
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
+      
+      {images.map(img => (
+        <figure class="overflow-hidden rounded-xl shadow hover:scale-105 transition">
+          <img src={img.src} alt={img.alt} class="w-full h-120 object-cover" loading="lazy" />
+        </figure>
+      ))}
+      
+    </div>
+  </div>
+</section>

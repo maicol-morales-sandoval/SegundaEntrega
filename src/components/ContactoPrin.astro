@@ -1,0 +1,78 @@
+---
+import InfoItem from '../components/InfoContacto.astro';
+---
+
+<div class="container mx-auto p-4 md:p-8">
+  <div class="bg-white rounded-lg shadow-xl overflow-hidden mt-32">
+    <div class="p-6 md:p-10 grid grid-cols-1 lg:grid-cols-2 gap-10">
+      
+      <div>
+        <h2 class="titulos">Contacte con Nosotros</h2>
+        
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-y-4 gap-x-8 text-negro">
+
+          <InfoItem>
+            <svg slot="icon" class="h-6 w-6 mr-3 text-azul" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            Panamericana #1222 - Gamboa, Castro, Chile
+          </InfoItem>
+
+          <InfoItem>
+            <svg slot="icon" class="h-6 w-6 mr-3 text-azul" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            (65) 253 0950
+          </InfoItem>
+
+          <InfoItem class="sm:col-span-2 mt-2">
+            <svg slot="icon" class="h-6 w-6 mr-3 text-azul" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+            secretaria@liceopabloneruda.cl
+          </InfoItem>
+        </div>
+
+        <p class="mt-8 text-sm text-gray-500">
+          Por favor, complete el formulario para enviarnos un mensaje directo.
+        </p>
+      </div>
+
+      <div>
+         <form class="space-y-5">
+            <div>
+              <label for="asunto" class="block text-sm font-medium text-negro">Asunto</label>
+              <select id="asunto" name="asunto" class="contacto-form ">
+                <option>Atención Apoderados</option>
+                <option>Matriculas</option>
+                <option>Consulta General</option>
+              </select>
+            </div>
+            <div>
+              <label for="email" class="block text-sm font-medium text-negro">Dirección de correo electrónico</label>
+              <input type="email" id="email" name="email" class="contacto-form" placeholder="su@email.com">
+            </div>
+            <div>
+              <label for="archivo" class="block text-sm font-medium text-negro">Archivo adjunto</label>
+              <input type="file" id="archivo" name="archivo" class="contacto-form">
+            </div>
+            <div>
+              <label for="mensaje" class="block text-sm font-medium text-negro">Mensaje</label>
+              <textarea id="mensaje" name="mensaje" rows="4" class="contacto-form" placeholder="¿Cómo podemos ayudarle?"></textarea>
+            </div>
+            <div class="text-right">
+              <button type="submit" class="inline-flex justify-center py-2 px-6 border border-transparent shadow-sm text-sm font-medium rounded-md text-white bg-blue-700 hover:bg-blue-800 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500">
+                Enviar
+              </button>
+            </div>
+          </form>
+      </div>
+    </div>
+    
+    <div class="w-full">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d1471.2006488197273!2d-73.7732488!3d-42.4830205!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x962219dda7e01069%3A0xe12a43f0a5104e94!2sLiceo%20T%C3%A9cnico%20Profesional%20Pablo%20Neruda!5e0!3m2!1ses-419!2scl!4v1758664516951!5m2!1ses-419!2scl"
+        class="w-full h-[450px]"
+        style="border:0;" 
+        allowfullscreen="" 
+        loading="lazy" 
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+
+  </div>
+</div>

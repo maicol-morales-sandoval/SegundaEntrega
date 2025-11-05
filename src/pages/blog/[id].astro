@@ -1,0 +1,68 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import articlesData from "../../data/data.json";
+
+export async function getStaticPaths() {
+  const articles = articlesData;
+  return articles.map((article, index) => ({
+    params: { id: String(article.id) },
+    props: { article, index },
+  }));
+}
+
+const { article, index } = Astro.props as { article: any; index: number };
+const articles = articlesData as any[];
+
+const hero = article.imagedos ?? article.image;
+---
+<Layout>
+  <main class="articulos-base">
+    <article class="articulos">
+      <div class="relative">
+        {hero && (
+          <img
+            class="img-articulos"
+            src={hero.src}
+            alt={hero.alt ?? (article.titleArt || article.title)}
+            loading="lazy"
+            decoding="async"
+          />
+        )}
+        <div class="overlay"></div>
+        <h1 class="titulo-articulo">{article.titleArt || article.title}</h1>
+      </div>
+
+      <div class="p-8 md:p-12">
+        <p class="fecha-articulos">
+          Publicado el {article.date} · {article.categoria ?? "Actividades"}
+        </p>
+
+        {article.Contenido && (
+          <div class="articulo-contenido" set:html={article.Contenido} />
+        )}
+
+        {article.title2 && (
+          <div class="titulos !text-3xl !mt-4" set:html={article.title2} />
+        )}
+
+        {article.Contenido2 && (
+          <div class="articulo-contenido" set:html={article.Contenido2} />
+        )}
+
+        {article.title3 && (
+          <div class="titulos !text-3xl !mt-4" set:html={article.title3} />
+        )}
+
+        {article.Contenido3 && (
+          <div class="articulo-contenido" set:html={article.Contenido3} />
+        )}
+
+        <div class="mt-12 text-center">
+          <a href="../blog" class="boton-blog">
+            <span class="text-lg">←</span> Volver a Actividades
+          </a>
+        </div>
+      </div>
+    </article>
+  </main>
+</Layout>

@@ -1,0 +1,22 @@
+---
+interface Props {
+  img: string;
+  alt: string;
+  title: string;
+  description: string;
+  id?: string; // ID opcional para navegación
+}
+const { img, alt, title, description, id } = Astro.props;
+---
+<article class="tarjeta-especialidades transform transition-all duration-300 hover:-translate-y-1">
+  <div class="icono-especialidad">
+    <img src={img} alt={alt} class="h-16 w-16 sm:h-20 sm:w-20 object-contain" />
+  </div>
+  <h3 class="titulo-especialidades text-center sm:text-left">{title}</h3>
+  <p class="text-negro text-sm sm:text-base">{description}</p>
+  {id && (
+    <a href={`/especialidades/${id}`} class="mt-4 inline-block text-blue-600 hover:text-blue-800 font-medium">
+      Ver más →
+    </a>
+  )}
+</article>

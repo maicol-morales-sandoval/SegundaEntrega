@@ -1,0 +1,30 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import ActividadCard from '../../components/ActividadCard.astro';
+import actividades from '../../data/data.json';
+---
+
+<Layout>
+  <section class="py-12 md:py-20">
+    <div class="container mx-auto px-4">
+      <div class="text-center mt-20 mb-10">
+        <h1 class="titulos">Actividades del último año</h1>
+        <p class="text-gris-claro mt-2">Descubre los últimos eventos y noticias de nuestra comunidad.</p>
+      </div>
+
+      <div class="relative">
+        <div class="flex flex-wrap justify-center gap-4 py-10">
+          {actividades.map((actividad) => (
+            <ActividadCard
+              href={`/blog/${actividad.id}`}
+              date={actividad.date}
+              title={actividad.title}
+              descripcion={actividad.descripcion}
+              image={actividad.image}
+            />
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>

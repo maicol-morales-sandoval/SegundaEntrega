@@ -1,0 +1,12 @@
+---
+const { class: className } = Astro.props;
+---
+
+<div class:list={["flex items-start", className]}>
+  <div class="shrink-0">
+    <slot name="icon" />
+  </div>
+  <span>
+    <slot />
+  </span>
+</div>

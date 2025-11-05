@@ -1,0 +1,35 @@
+---
+import EspecialidadCard from './TarjetasEspecialidades.astro';
+import Parvularia from '../assets/images/iconos/parvulo.png';
+import Informatica from '../assets/images/iconos/informatica.png';
+
+const especialidades = [
+  {
+    src: Parvularia,
+    alt: "Icono de Atención de Párvulos",
+    title: "Atención de Párvulos",
+    description: "Formamos profesionales en educación inicial con enfoque lúdico, afectivo y seguro para la primera infancia."
+  },
+  {
+    src: Informatica,
+    alt: "Icono de Telecomunicaciones",
+    title: "Telecomunicaciones",
+    description: "Capacitación en redes, comunicaciones y sistemas para el mundo laboral actual."
+  }
+];
+---
+<section class="py-16">
+  <div class="container mx-auto px-6 text-center">
+    <h2 class="titulos">Nuestras Especialidades</h2>
+    <div class="grid gap-6 md:grid-cols-2">
+      {especialidades.map(esp => (
+        <EspecialidadCard
+          img={esp.src.src}
+          alt={esp.alt}
+          title={esp.title}
+          description={esp.description}
+        />
+      ))}
+    </div>
+  </div>
+</section>

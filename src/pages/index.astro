@@ -1,0 +1,16 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Principal from '../components/PrincipalIndex.astro';
+import Especialidades from '../components/EspecialidadesIndex.astro';
+import Galeria from '../components/GaleriaIndex.astro';
+import ContactoIndex from '../components/ContactoIndex.astro';
+---
+<Layout>
+  <Principal />
+
+  <div class="bg-gray-50 -mt-2">
+    <Especialidades />
+    <Galeria />
+    <ContactoIndex />
+  </div>
+</Layout>

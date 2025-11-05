@@ -1,0 +1,87 @@
+---
+import Layout from "../layouts/Layout.astro";
+import fondo from "/src/assets/images/frente-pablo.jpg";
+import Parvularia from "../assets/images/parvuloespecialidad.jpg";
+import Informatica from "../assets/images/especialidadti.jpg";
+---
+<Layout>
+<section class="relative h-[300px] md:h-[420px]">
+  <img
+    src={fondo.src}
+    alt="Fachada del Liceo Pablo Neruda"
+    class="absolute inset-0 w-full h-full object-cover"
+    loading="lazy"
+  />
+  <div class="overlay"></div>
+
+  <div class="relative z-10 flex items-center justify-center h-full px-4">
+    <h1 class="titulo-principal !text-blanco">
+      Nuestras Especialidades
+    </h1>
+  </div>
+</section>
+
+  <main class="bg-gray-50 py-16">
+    <div class="container mx-auto px-6">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6 mb-10">
+        <div class="max-w-2xl">
+          <p class="mt-3 text-negro">
+            Nuestras especialidades combinan teoría con práctica en talleres y laboratorios. Aprenderás con proyectos reales y apoyo de docentes con experiencia.
+          </p>
+        </div>
+
+        <div class="flex gap-3">
+          <a href="/postula" class="inline-flex items-center gap-2 px-5 py-3 bg-azul text-blanco font-semibold rounded-lg shadow-lg hover:translate-y-[-2px] transition-transform">
+            Postula ahora
+          </a>
+          <a href="/contacto" class="inline-flex items-center gap-2 px-4 py-3 border border-gris-claro rounded-lg text-negro bg-blanco hover:shadow-sm transition">
+            Contactar
+          </a>
+        </div>
+      </div>
+
+      <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <article class="tarjeta-especialidad">
+          <div class="relative h-48">
+            <img src={Parvularia.src} alt="Asistente de Párvulo" loading="lazy" decoding="async" class="img-especialidades"/>
+          </div>
+
+          <div class="p-6">
+            <h3 class="titulo-especialidad">Asistente de Párvulo</h3>
+            <p class="text-especialidad">Formación en cuidado y estimulación de la primera infancia. Prácticas en sala cuna y jardines infantiles.</p>
+
+            <ul>
+              <li class="list-especialidad"> Técnicas de estimulación temprana</li>
+              <li class="list-especialidad"> Diseño de actividades lúdicas</li>
+              <li class="list-especialidad"> Seguridad y bienestar infantil</li>
+            </ul>
+
+            <a href="https://www.bing.com/ck/a?!&&p=f911696a505a8c861679364195da222f6d5604db7f4ccb32de4ad4f963b7057dJmltdHM9MTc1ODY3MjAwMA&ptn=3&ver=2&hsh=4&fclid=2b14b601-76f3-67f7-24a4-a4f1774a66ce&psq=asistente+parvulo+qu%c3%a9&u=a1aHR0cHM6Ly9sYS1yZXNwdWVzdGEuY29tL2Jsb2cvY3VhbC1lcy1lbC1yb2wtZGUtbGEtYXNpc3RlbnRlLWRlLXBhcnZ1bG9zLw" class="inline-flex items-center px-6 py-3 border border-transparent text-base font-medium rounded-md text-white bg-blue-600 hover:bg-blue-700">
+                Más sobre Párvulos
+            </a>
+          </div>
+        </article>
+
+        <article class="tarjeta-especialidad">
+          <div class="relative h-48">
+            <img src={Informatica.src} alt="Informática" loading="lazy" decoding="async" class="img-especialidades" />
+          </div>
+
+          <div class="p-6">
+            <h3 class="titulo-especialidad">Informática y Telecomunicaciones</h3>
+            <p class="text-especialidad">Aprende programación, redes, seguridad y desarrollo web con proyectos prácticos y talleres equipados.</p>
+
+            <ul>
+              <li class="list-especialidad"> Desarrollo web y apps</li>
+              <li class="list-especialidad"> Redes y comunicaciones</li>
+              <li class="list-especialidad"> Seguridad informática</li>
+            </ul>
+
+            <a href="https://www.bing.com/ck/a?!&&p=44cb4860d100aa94479b9da9785227ed941b98c242531312c95cfea30ebe5150JmltdHM9MTc1ODY3MjAwMA&ptn=3&ver=2&hsh=4&fclid=2b14b601-76f3-67f7-24a4-a4f1774a66ce&psq=qu%c3%a9+es+el+t%c3%a9cnico+en+inform%c3%a1tica&u=a1aHR0cHM6Ly9pbmZvcm1hdGVjZGlnaXRhbC5jb20vcXVlLWhhY2UtdW4tdGVjbmljby1lbi1pbmZvcm1hdGljYS15LWN1YWxlcy1zb24tc3VzLWZ1bmNpb25lcy8" class="inline-flex items-center px-6 py-3 border border-transparent text-base font-medium rounded-md text-white bg-blue-600 hover:bg-blue-700">
+                Más sobre Informática
+            </a>
+          </div>
+        </article>
+    </div>
+  </main>
+</Layout>

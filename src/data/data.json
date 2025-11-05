@@ -1,0 +1,123 @@
+[
+  {
+    "id": 1,
+    "href": "/blog/articulo_1",
+    "date": "26 de Agosto, 2025",
+    "title": "Día Técnico Profesional",
+    "titleArt": "Feria Científica Anual Deslumbra con Proyectos Innovadores",
+    "descripcion": "Nuestros estudiantes presentaron proyectos innovadores, demostrando su pasión por la ciencia y la tecnología.",
+    "Contenido": " La comunidad del Liceo Pablo Neruda se reunió esta semana para celebrar una nueva edición de nuestra esperada Feria Científica Anual. Los pasillos se llenaron de energía y curiosidad mientras los estudiantes de todos los niveles presentaban proyectos que abarcaron desde la robótica hasta la sostenibilidad ambiental. <br> Uno de los proyectos más destacados fue el desarrollado por el equipo de tercer año medio, quienes crearon un prototipo de sistema de purificación de agua utilizando materiales reciclados y energía solar. 'Queríamos encontrar una solución práctica a un problema local, demostrando que la ciencia puede tener un impacto directo y positivo en nuestra comunidad', comentó uno de los integrantes del equipo.",
+    "title2": "Innovación y Espíritu Colaborativo",
+    "Contenido2": "El evento no solo fue una vitrina para el talento científico, sino también un ejemplo del espíritu colaborativo que fomentamos. Profesores, apoderados y estudiantes trabajaron codo a codo para que la feria fuera un éxito, reforzando los lazos que nos unen como institución educativa. Felicitamos a todos los participantes por su dedicación y creatividad. Ya estamos ansiosos por ver las ideas que surgirán para la próxima edición.",
+    "image": {
+      "src": "../public/assets/images/data/dia-tecnico.jpg",
+      "alt": "Día técnico"
+    },
+    "imagedos": {
+      "src": "../public/assets/images/data/dia-tecnico2.jpg",
+      "alt": "Feria científica"
+    }
+  },
+  {
+    "id": 2,
+    "href": "/blog/articulo_2",
+    "date": "10 de Septiembre, 2025",
+    "title": "Celebrando Fiestas Patrias",
+    "titleArt": "Liceo pablo neruda celebra fiestas patrias con acto cívico y actividades folclóricas",
+    "descripcion": "Nuestro liceo celebra las fiestas patrias con un acto cívico y actividades folclóricas.",
+    "Contenido": "la comunidad del liceo pablo neruda celebro las fiestas patrias junto a todos sus alumnos y profesores con muchas activiades y danzas folclóricas. <br> Las Fiestas Patrias, conocidas coloquialmente como 'el Dieciocho', conmemoran la Primera Junta Nacional de Gobierno, que tuvo lugar el 18 de septiembre de 1810. Esta fecha marca el inicio del proceso de independencia de Chile de la Corona española. Las celebraciones se han llevado a cabo desde 1811 y se han convertido en una de las festividades más importantes del país, resaltando la identidad nacional y las tradiciones chilenas.",
+    "title2": "Acto cívico y destrezas folclóricas",
+    "Contenido2": "los alumnos realizaron un acto cívico donde se les dio la oportunidad de hablar sobre la importancia de las fiestas patrias y como se celebra en Chile. demostraron sus habilidades bailando bailes tipicos de la zona sur de chile, de la zona central y de la zona norte de chile y por ultimo de la zona norte, demostrando que en conjunto se puede demostrar el amor a la bandera de chile.<br><br>Felicitamos a todos los estudiantes por su participación y dedicación en las fiestas patrias.",
+    "image": {
+      "src": "../public/assets/images/data/fiestas-patrias.jpg",
+      "alt": "Fiestas patrias"
+    },
+    "imagedos": {
+      "src": "../public/assets/images/data/fiestas-patrias2.jpg",
+      "alt": "Fiestas patrias 2"
+    }
+  },
+  {
+    "id": 3,
+    "href": "/blog/articulo_3",
+    "date": "07 de agosto, 2025",
+    "title": "Postulaciones Abiertas",
+    "titleArt": "Proceso de Postulaciones para Matrículas 2026",
+    "descripcion": "Querida comunidad, recuerden que ya comenzaron las postulaciones para el año 2026. ¡No te quedes sin tu cupo!",
+    "Contenido": "<strong>¡Comunidad educativa, les damos la bienvenida al proceso de postulación para el año académico 2026! Conozcan los plazos y requisitos para ser parte de nuestra familia.</strong>",
+    "title2": "Fechas Clave del Proceso",
+    "Contenido2": "<strong><ul><li>Inicio de Postulaciones: 01 de octubre de 2025</li><li>Cierre de Postulaciones: 30 de noviembre de 2025</li><li> Publicación de Resultados: 15 de diciembre de 2025</li><li> Periodo de Matrícula: 16 al 30 de diciembre de 2025</li></ul></strong><br><br> Es fundamental que las familias respeten estas fechas para asegurar un cupo. El proceso es completamente en línea a través de nuestro portal de admisión.",
+    "title3": "Requisitos para Postular",
+    "Contenido3": "<strong>Para formalizar la postulación, los apoderados deberán tener a mano la siguiente documentación:<ul><li>1. Certificado de nacimiento del estudiante.</li><li> 2. Copia del carnet de identidad del apoderado.</li><li> 3. Informe de notas del año anterior.</li> <li> 4. Certificado de residencia (opcional). </li></ul></strong><br><br> Para más detalles, contáctanos directamente.",
+    "image": {
+      "src": "../public/assets/images/data/admision.png",
+      "alt": "Admisiones 2026"
+    },
+    "imagedos": {
+      "src": "../public/assets/images/data/postulacion.jpg",
+      "alt": "Postulaciones 2026"
+    }
+  },
+  {
+    "id": 4,
+    "href": "/blog/articulo_4",
+    "date": "24 de abril, 2025",
+    "title": "Feliz Día del Libro",
+    "titleArt": "Liceo pablo neruda celebra el dia del libro",
+    "descripcion": "Celebración del día del libro en nuestro liceo. Felicitamos a las profesoras Mayra y Andrea por tan bello trabajo realizado junto a los estudiantes.",
+    "Contenido": "La comunidad del Liceo Pablo Neruda se reunió para celebrar el dia del libro con una gran festividad. <br><br>El Día Internacional del Libro se celebra el 23 de abril de cada año. Esta fecha fue designada por la UNESCO en 1995 para fomentar la lectura, la industria editorial y la protección de la propiedad intelectual.",
+    "title2": "Creatividad y talento en este dia",
+    "Contenido2": "En el Liceo Pablo Neruda, celebramos el Día Internacional del Libro con una gran festividad. Los estudiantes y profesores se unieron para disfrutar de una variedad de actividades que promueven la lectura y el amor por los libros. <br><br> Felicitamos a todos los estudiantes por su dedicación y creatividad. Ya estamos ansiosos por ver las ideas que surgirán para el próximo año.",
+    "image": {
+      "src": "../public/assets/images/data/libro1.jpg",
+      "alt": "Festejando el día del libro"
+    },
+    "imagedos": {
+      "src": "../public/assets/images/data/libro2.jpg",
+      "alt": "Festejando el día del libro 2"
+    }
+  },
+  
+  {
+    "id": 5,
+    "href": "/blog/articulo_5",
+    "date": "26 de Mayo, 2025",
+    "title": "Feliz Día del Estudiante",
+    "titleArt": "¡Feliz Día del Alumno, Futuros Profesionales!",
+    "descripcion": "A todos los estudiantes del Liceo Técnico Pablo Neruda: ¡Feliz día! Hoy celebramos su esfuerzo, ingenio y la habilidad con la que moldean el mañana.",
+    "Contenido": "El Liceo Técnico Profesional Pablo Neruda se llenó de alegría y celebración en una jornada dedicada a nuestros estudiantes. En este día tan especial, quisimos reconocer su esfuerzo, dedicación y el rol fundamental que cumplen en la comunidad educativa.",
+    "title2": "Una Jornada Llena de Sorpresas",
+    "Contenido2": "La jornada comenzó con un acto de bienvenida donde se destacó el valor del estudiante como pilar de nuestra institución. Posteriormente, se llevaron a cabo diversas actividades recreativas, deportivas y culturales para el disfrute de todos.",
+    "title3":"Talento y Diversión",
+    "Contenido3": "Entre risas y compañerismo, nuestros alumnos demostraron su talento en concursos de baile y música, mientras que los docentes y directivos se unieron a la celebración participando en juegos y dinámicas. Fue un espacio para fortalecer los lazos y crear recuerdos inolvidables.<br><br>Extendemos nuestro más sincero agradecimiento a cada uno de nuestros alumnos. Ustedes son la razón de ser de nuestro liceo. ¡Feliz Día!",
+    "image": {
+      "src": "../public/assets/images/data/dia-estudiante.jpg",
+      "alt": "Día del estudiante"
+    },
+    "imagedos": {
+      "src": "../public/assets/images/data/dia-estudiante2.jpg",
+      "alt": "Día del estudiante 2"
+    }
+  },
+  {
+    "id": 6,
+    "href": "/blog/articulo_6", 
+    "date": "21 de abril, 2025",
+    "title": "Salida Pedagógica Párvulo",
+    "titleArt": "Salida Pedagógica Párvulo",
+    "descripcion": "Las estudiantes de la especialidad de atención de párvulo de 3° Medio realizaron una salida pedagógica a una escuela infantil.",
+    "Contenido": "Las estudiantes de tercer año de la especialidad de Atención de Párvulos realizaron una enriquecedora salida pedagógica a un reconocido centro de educación infantil. Esta actividad, clave en su formación, les permitió ver de cerca la teoría aplicada en un entorno real.",
+    "title2": "Aprendizaje en la Práctica",
+    "Contenido2": "Durante la visita, las futuras técnicas tuvieron la oportunidad de observar las dinámicas de sala, la interacción entre educadoras y niños, y la organización de los espacios de aprendizaje. Fue una experiencia invaluable para complementar lo aprendido en el aula y entender los desafíos y alegrías de la profesión.",
+    "title3": "Un Vistazo al Futuro",
+    "Contenido3": "Las estudiantes pudieron conversar con el equipo docente del centro, quienes compartieron sus experiencias, consejos y la pasión por su trabajo. Esta interacción directa les brindó una visión más clara de su futuro laboral y las inspiró a seguir cultivando su vocación.<br><br>Agradecemos al centro de educación infantil por abrirnos sus puertas y contribuir a la formación de nuestras estudiantes. ¡Esperamos que esta experiencia sea un gran paso en su camino profesional!",
+    "image": {
+      "src": "../public/assets/images/data/parvulo.jpg",
+      "alt": "Actividad de párvulo"
+    },
+    "imagedos": {
+      "src": "../public/assets/images/data/parvulos2.jpg",
+      "alt": "Actividad de párvulo 2"
+    }
+  }
+]

@@ -1,0 +1,118 @@
+@import "tailwindcss";
+@import "@fontsource/ibm-plex-mono";
+
+@theme{
+    --font-titulos: 'IBM Plex Mono', monospace;
+
+
+    --color-azul: #1c398e;
+    --color-azul-claro: #155dfc;
+    --color-negro: #000000;
+    --color-blanco: #ffffff;
+    --color-amarillo: #facc15;
+    --color-grisB: #d1d5db;
+    --color-gris-claro: #4a5665;
+}
+/*TItulos*/
+@layer components{
+    .titulo-especialidades{
+        @apply text-xl font-semibold mb-2 font-titulos;
+    }
+    .titulo-principal{
+        @apply text-4xl md:text-6xl font-extrabold mb-4 leading-tight font-titulos;
+    }
+    .titulo-pilar{
+        @apply text-2xl font-bold mb-2 font-titulos;
+    }
+    .titulos{
+        @apply text-3xl font-extrabold text-center text-negro mb-8 font-titulos;
+    }
+    .titulo-especialidad{
+        @apply text-xl font-semibold text-negro mb-2 font-titulos;
+    }
+    .titulo-articulo{
+        @apply absolute bottom-6 left-6 text-blanco text-3xl md:text-5xl font-extrabold drop-shadow-lg font-titulos;
+    }
+}
+/*Texto*/
+@layer components{
+    .texto-gen{
+        @apply text-negro leading-relaxed;
+    }
+    .text-especialidad{
+        @apply text-sm text-gray-600 mb-4;
+    }
+    .list-especialidad{
+        @apply flex items-start gap-2 text-negro text-sm space-y-1 mb-4;
+    }
+}
+/*Tarjetas*/
+@layer components{
+    .tarjetas-especialidades{
+        @apply bg-blanco rounded-2xl p-4 sm:p-6 shadow hover:shadow-lg transition;
+    }
+    .tarjeta-pilar{
+        @apply bg-blue-50 rounded-lg shadow-md p-6;
+    }
+    .tarjeta-especialidad{
+        @apply  bg-blanco rounded-2xl shadow-md overflow-hidden hover:shadow-lg transition;
+    }
+    .articulos{
+        @apply w-full max-w-[1200px] mx-auto mt-10 md:mt-30 bg-blanco rounded-3xl shadow-2xl overflow-hidden transition-all duration-500 hover:shadow-blue-200;
+    }
+    .articulos-base{
+        @apply container mx-auto px-4 py-12  bg-gray-50 min-h-screen;
+    }
+    .articulo-contenido{
+        @apply space-y-6 text-gray-700 text-lg leading-relaxed;
+    }
+}
+/*Imagenes*/
+@layer components{
+    .icono-especialidad{
+        @apply flex items-center justify-center h-20 w-20 rounded-full mb-4 mx-auto;
+    }
+    .img-especialidades{
+        @apply absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform;
+    }
+    .img-articulos{
+        @apply w-full h-48 sm:h-64 md:h-[450px] object-cover brightness-95 hover:brightness-100 transition duration-300;
+    }
+}
+/*Otros*/
+@layer components{
+    .overlay{
+        @apply absolute inset-0 bg-negro/60;
+    }
+    .contacto-form{
+        @apply mt-1 block w-full px-3 py-2 bg-blanco border border-grisB rounded-md;
+    }
+    .fecha-articulos{
+        @apply text-sm text-blue-700 font-semibold uppercase tracking-wide mb-2;
+    }
+    .boton-blog{
+        @apply inline-flex items-center gap-2 bg-blue-700 text-white font-semibold py-3 px-8 rounded-full hover:bg-blue-800 transition-transform transform hover:-translate-y-1 hover:shadow-lg;
+    }
+}
+/*Wave Divider*/    
+@layer components{
+.wave-divider {
+            position: absolute;
+            bottom: -1px; 
+            left: 0;
+            width: 100%;
+            overflow: hidden;
+            line-height: 0;
+            transform: rotate(180deg);
+        }
+        .wave-divider svg {
+            position: relative;
+            display: block;
+            width: calc(100% + 1.3px);
+            height: 150px;
+        }
+        .wave-divider .shape-fill {
+            fill: #f3f4f6; 
+        }
+
+}

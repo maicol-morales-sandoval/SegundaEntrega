@@ -1,0 +1,27 @@
+---
+// src/components/ActividadCard.astro
+interface Props {
+  href: string;
+  date: string;
+  title: string;
+  descripcion: string;
+  image: {
+    src: string;
+    alt: string;
+  };
+}
+const { href, date, title, descripcion, image } = Astro.props;
+---
+<div class="shrink-0 w-80 md:w-96 snap-center">
+  <div class="bg-blanco rounded-lg shadow-lg overflow-hidden h-full flex flex-col">
+    <img class="w-full h-48 object-cover" src={image.src} alt={image.alt}>
+    <div class="p-6 flex flex-col grow">
+      <p class="text-sm text-azul font-semibold">{date}</p>
+      <h3 class="text-xl font-bold text-negro mt-2 mb-2">{title}</h3>
+      <p class="text-gray-600 grow">{descripcion}</p>
+      <a href={href} class="mt-4 text-azul-claro font-semibold hover:underline self-start">
+        Leer más →
+      </a>
+    </div>
+  </div>
+</div>

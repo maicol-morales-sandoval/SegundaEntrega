@@ -1,0 +1,106 @@
+---
+import { navMenu } from "../data/navMenu";
+import BarraHeader from "./BarraHeader.astro";
+import logo from "../assets/images/logo/logo.png";
+---
+
+<header>
+  <BarraHeader />
+
+  <nav class="fixed top-[36px] inset-x-0 bg-azul/[0.7] z-40 shadow-md">
+    <div class="container mx-auto flex flex-wrap items-center justify-between px-4 py-2">
+      <a href="/" class="flex items-center" aria-label="Ir al inicio">
+        <img src={logo.src} alt="Logo liceo" class="h-[80px] md:h-[110px] w-auto mr-3" />
+      </a>
+
+      <button id="menu-toggle" class="md:hidden flex items-center px-3 py-2 text-amarillo border rounded border-amarillo hover:text-blanco hover:border-blanco" aria-controls="menu" aria-expanded="false">
+        <span class="sr-only">Abrir menú de navegación</span>
+        <svg class="fill-current h-5 w-5" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+          <title>Menú</title>
+          <path d="M0 3h20v2H0V3zm0 6h20v2H0V9zm0 6h20v2H0v-2z"/>
+        </svg>
+      </button>
+
+      <!-- Menú de navegación -->
+      <div id="menu" class="hidden md:flex w-full md:w-auto items-center md:ml-auto md:mt-0">
+        <ul class="flex flex-col w-full md:flex-row md:items-center md:space-x-6 text-blanco text-[18px] sm:text-[20px] text-center">
+          {
+            navMenu.map((item) => (
+              <li class="group relative border-b md:border-0 border-azul">
+                <a
+                  href={item.url}
+                  class="block py-3 px-4 md:py-2 md:px-3 transition duration-300 ease-in-out hover:text-amarillo hover:bg-azul md:hover:bg-transparent"
+                >
+                  {item.name}
+                  <span class="hidden md:block absolute left-0 bottom-0 w-0 h-[2px] bg-amarillo transition-all duration-300 group-hover:w-full" />
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- Backdrop para móviles -->
+  <div id="menu-backdrop" class="fixed inset-0 bg-negro/40 z-30 hidden md:hidden" aria-hidden="true"></div>
+</header>
+
+<script>
+  // Script para controlar el menú hamburguesa
+  document.addEventListener('DOMContentLoaded', () => {
+    const menuToggle = document.getElementById('menu-toggle');
+    const menu = document.getElementById('menu');
+    const backdrop = document.getElementById('menu-backdrop');
+    
+    if (menuToggle && menu) {
+      menuToggle.addEventListener('click', () => {
+        const isHidden = menu.classList.toggle('hidden');
+        menuToggle.setAttribute('aria-expanded', String(!isHidden));
+        if (backdrop) backdrop.classList.toggle('hidden', isHidden);
+      });
+      
+      // Cerrar menú al hacer clic en un enlace (en móviles)
+      const menuLinks = menu.querySelectorAll('a');
+      menuLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          if (window.innerWidth < 768) { // Solo en móviles
+            menu.classList.add('hidden');
+            menuToggle.setAttribute('aria-expanded', 'false');
+            if (backdrop) backdrop.classList.add('hidden');
+          }
+        });
+      });
+      // Cerrar con clic en el backdrop
+      if (backdrop) {
+        backdrop.addEventListener('click', () => {
+          menu.classList.add('hidden');
+          menuToggle.setAttribute('aria-expanded', 'false');
+          backdrop.classList.add('hidden');
+        });
+      }
+      // Cerrar con tecla ESC
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && window.innerWidth < 768) {
+          if (!menu.classList.contains('hidden')) {
+            menu.classList.add('hidden');
+            menuToggle.setAttribute('aria-expanded', 'false');
+            if (backdrop) backdrop.classList.add('hidden');
+          }
+        }
+      });
+      
+      // Ajustar visibilidad del menú al cambiar tamaño de ventana
+      window.addEventListener('resize', () => {
+        if (window.innerWidth >= 768) {
+          menu.classList.remove('hidden');
+          menuToggle.setAttribute('aria-expanded', 'true');
+          if (backdrop) backdrop.classList.add('hidden');
+        } else if (!menu.classList.contains('hidden')) {
+          menu.classList.add('hidden');
+          menuToggle.setAttribute('aria-expanded', 'false');
+          if (backdrop) backdrop.classList.add('hidden');
+        }
+      });
+    }
+  });
+</script>
